@@ -1,0 +1,114 @@
+.dashboard-container {
+  width: 100%;
+  min-width: 0;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  min-width: 0;
+  width: 100%;
+}
+
+.dashboard-overview-card {
+  border: 1px solid #dbe3ef;
+  border-radius: 16px;
+  padding: 18px;
+  background: #fff;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+  position: relative;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.dashboard-overview-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 34px rgba(15, 23, 42, 0.12);
+}
+
+.dashboard-overview-card .card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+  position: relative;
+  z-index: 1;
+}
+
+.dashboard-overview-card .icon-wrapper {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.dashboard-overview-card .card-badge {
+  text-align: right;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.dashboard-overview-card .badge-count {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #0f172a;
+  display: inline-block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.dashboard-overview-card .card-body {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+}
+
+.dashboard-overview-card .card-title {
+  margin: 0;
+  font-size: 1rem;
+  color: #0f172a;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.dashboard-overview-card .card-description {
+  margin-top: 4px;
+  font-size: 0.83rem;
+  color: #64748b;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.dashboard-overview-card .card-background-gradient {
+  position: absolute;
+  inset: 0;
+  background: var(--card-gradient);
+  opacity: 0.1;
+}
+
+@media (max-width: 640px) {
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-overview-card {
+    padding: 14px;
+  }
+
+  .dashboard-overview-card .card-header {
+    gap: 10px;
+  }
+
+  .dashboard-overview-card .badge-count {
+    font-size: 1.05rem;
+  }
+}

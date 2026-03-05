@@ -1,0 +1,351 @@
+.ups-root {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+ 
+/* Toast */
+.ups-toast {
+  position: fixed;
+  top: 20px;
+  right: 24px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 20px;
+  border-radius: 10px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  z-index: 999;
+  animation: ups-slide-in 0.3s ease;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+}
+ 
+.ups-toast-success { background: #ecfdf5; color: #059669; border: 1px solid #6ee7b7; }
+.ups-toast-error   { background: #fef2f2; color: #dc2626; border: 1px solid #fca5a5; }
+ 
+@keyframes ups-slide-in {
+  from { transform: translateX(40px); opacity: 0; }
+  to   { transform: translateX(0);    opacity: 1; }
+}
+ 
+/* Hero */
+.ups-hero {
+  background: var(--bg-gradient);
+  border-radius: 16px;
+  padding: 28px 32px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+ 
+.ups-hero-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: var(--secondary-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: white;
+  flex-shrink: 0;
+  position: relative;
+}
+ 
+.ups-avatar-ring {
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 2px solid rgba(59, 130, 246, 0.4);
+}
+ 
+.ups-hero-info {
+  flex: 1;
+}
+ 
+.ups-hero-name {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 4px;
+}
+ 
+.ups-hero-email {
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 10px;
+}
+ 
+.ups-hero-meta {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+ 
+.ups-account-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+ 
+.ups-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+ 
+.ups-status-active  { background: rgba(16,185,129,0.2); color: #6ee7b7; }
+.ups-status-active .ups-status-dot { background: #10b981; }
+.ups-status-inactive { background: rgba(245,158,11,0.2); color: #fcd34d; }
+.ups-status-inactive .ups-status-dot { background: #f59e0b; }
+ 
+.ups-customer-id {
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.45);
+  font-family: monospace;
+}
+ 
+.ups-edit-btn {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 18px;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: white;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition:0.2s;
+  white-space: nowrap;
+}
+ 
+.ups-edit-btn:hover { background: rgba(255,255,255,0.18); }
+ 
+/* Grid */
+.ups-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+ 
+.ups-card-full { grid-column: 1 / -1; }
+ 
+.ups-card {
+  background: #ffffff;
+  border-radius: 14px;
+  border: 1px solid #e4e8f0;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  overflow: hidden;
+}
+ 
+.ups-card-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 20px;
+  border-bottom: 1px solid #e4e8f0;
+  color: #64748b;
+}
+ 
+.ups-card-header h3 {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #1a2236;
+}
+ 
+.ups-card-body { padding: 20px; }
+ 
+/* Detail List */
+.ups-detail-list { display: flex; flex-direction: column; gap: 16px; }
+ 
+.ups-detail-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+ 
+.ups-detail-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: #f0f2f7;
+  color: #64748b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+ 
+.ups-detail-label {
+  font-size: 0.78rem;
+  color: #94a3b8;
+  margin-bottom: 2px;
+}
+ 
+.ups-detail-value {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #1a2236;
+}
+ 
+/* Edit Form */
+.ups-edit-form { display: flex; flex-direction: column; gap: 16px; }
+ 
+.ups-field { display: flex; flex-direction: column; gap: 6px; }
+ 
+.ups-field label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #64748b;
+}
+ 
+.ups-field input {
+  padding: 10px 14px;
+  border: 1.5px solid #e4e8f0;
+  border-radius: 9px;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+ 
+.ups-field input:focus { border-color: #3b82f6; }
+ 
+.ups-edit-actions { display: flex; gap: 10px; }
+ 
+.ups-save-btn {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 18px;
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition:0.2s;
+}
+ 
+.ups-save-btn:hover:not(:disabled) { background: var(--primary-color); }
+.ups-save-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+ 
+.ups-cancel-btn {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 18px;
+  background: #f1f5f9;
+  color: #64748b;
+  border: none;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+ 
+/* KYC */
+.ups-kyc-status-block {
+  padding: 14px 18px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+}
+ 
+.ups-kyc-verified  { background: #ecfdf5; }
+.ups-kyc-pending   { background: #fffbeb; }
+.ups-kyc-rejected  { background: #fef2f2; }
+.ups-kyc-none      { background: #f8fafc; }
+ 
+.ups-kyc-label {
+  font-weight: 700;
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+}
+ 
+.ups-kyc-verified .ups-kyc-label  { color: #059669; }
+.ups-kyc-pending .ups-kyc-label   { color: #d97706; }
+.ups-kyc-rejected .ups-kyc-label  { color: #dc2626; }
+.ups-kyc-none .ups-kyc-label      { color: #64748b; }
+ 
+.ups-kyc-desc { font-size: 0.82rem; color: #64748b; }
+ 
+.ups-kyc-details { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+ 
+.ups-kyc-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.84rem;
+  color: #64748b;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e4e8f0;
+}
+ 
+.ups-kyc-row strong { color: #1a2236; }
+ 
+.ups-kyc-actions { display: flex; flex-direction: column; gap: 8px; }
+ 
+.ups-kyc-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+ 
+.ups-kyc-primary { background: var(--primary-color); color: white; }
+.ups-kyc-danger  { background: #fef2f2; color: #dc2626; }
+.ups-kyc-waiting { font-size: 0.83rem; color: #d97706; }
+ 
+/* Account Grid */
+.ups-account-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+ 
+.ups-account-item {
+  padding: 16px;
+  background: #f8fafc;
+  border-radius: 10px;
+  border: 1px solid #e4e8f0;
+}
+ 
+.ups-account-label {
+  font-size: 0.78rem;
+  color: #94a3b8;
+  margin-bottom: 6px;
+}
+ 
+.ups-account-value {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #1a2236;
+}
+ 
+.ups-mono { font-family: monospace; font-size: 0.82rem; }
+.text-green  { color: #10b981; }
+.text-yellow { color: #f59e0b; }
+ 
+@media (max-width: 900px) {
+  .ups-grid { grid-template-columns: 1fr; }
+  .ups-card-full { grid-column: 1 / -1; }
+  .ups-account-grid { grid-template-columns: 1fr 1fr; }
+  .ups-hero { flex-wrap: wrap; }
+}
+ 
+@media (max-width: 600px) {
+  .ups-account-grid { grid-template-columns: 1fr; }
+}

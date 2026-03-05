@@ -1,0 +1,41 @@
+.notif-popups {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 2000;
+  width: min(360px, calc(100vw - 40px));
+}
+ 
+.notif-popup {
+  background: var(--bg-gradient);
+  color: #fff;
+  border-radius: 10px;
+  padding: 12px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+}
+ 
+.notif-popup-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+ 
+.notif-popup p {
+  margin: 0 0 8px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+ 
+.notif-popup button {
+  border: none;
+  background: var(--secondary-color);
+  color: #052e16;
+  font-weight: 700;
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+}

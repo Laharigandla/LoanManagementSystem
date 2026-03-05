@@ -1,0 +1,260 @@
+.uss2-root {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+ 
+/* Contact Banner */
+.uss2-contact-banner {
+  display: flex;
+  align-items: center;
+  background: var(--bg-gradient);
+  border-radius: 14px;
+  padding: 20px 28px;
+  gap: 0;
+}
+ 
+.uss2-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+ 
+.uss2-contact-item svg { color: #93c5fd; flex-shrink: 0; }
+ 
+.uss2-contact-label {
+  font-size: 0.74rem;
+  color: rgba(255,255,255,0.5);
+  margin-bottom: 3px;
+}
+ 
+.uss2-contact-value {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: white;
+}
+ 
+.uss2-contact-divider {
+  width: 1px;
+  height: 40px;
+  background: rgba(255,255,255,0.1);
+  margin: 0 24px;
+}
+ 
+/* Grid */
+.uss2-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: flex-start;
+}
+ 
+.uss2-right-col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+ 
+.uss2-card {
+  background: white;
+  border-radius: 14px;
+  border: 1px solid #e4e8f0;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  overflow: hidden;
+}
+ 
+.uss2-card-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 20px;
+  border-bottom: 1px solid #e4e8f0;
+  color: #64748b;
+}
+ 
+.uss2-card-header h3 {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #1a2236;
+}
+ 
+/* Ticket Form */
+.uss2-ticket-form {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+ 
+.uss2-field { display: flex; flex-direction: column; gap: 6px; }
+ 
+.uss2-field label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #64748b;
+}
+ 
+.uss2-field input,
+.uss2-field select,
+.uss2-field textarea {
+  padding: 10px 14px;
+  border: 1.5px solid #e4e8f0;
+  border-radius: 9px;
+  font-size: 0.88rem;
+  outline: none;
+  transition: border-color 0.2s;
+  resize: vertical;
+  font-family: inherit;
+  color: #1a2236;
+}
+ 
+.uss2-field input:focus,
+.uss2-field select:focus,
+.uss2-field textarea:focus { border-color: #3b82f6; }
+ 
+.uss2-submit-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  background: var(--bg-gradient);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+ 
+.uss2-submit-btn:hover:not(:disabled) { opacity: 0.9; }
+.uss2-submit-btn:disabled { opacity: 0.55; cursor: not-allowed; }
+ 
+/* Submitted State */
+.uss2-submitted {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 24px;
+  gap: 10px;
+  color: #059669;
+}
+ 
+.uss2-submitted p {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1a2236;
+}
+ 
+.uss2-submitted small { color: #64748b; font-size: 0.83rem; }
+ 
+/* Tickets List */
+.uss2-ticket-list {
+  padding: 8px 0;
+}
+ 
+.uss2-ticket-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  border-bottom: 1px solid #f1f5f9;
+}
+ 
+.uss2-ticket-row:last-child { border-bottom: none; }
+ 
+.uss2-ticket-id {
+  font-size: 0.75rem;
+  color: #3b82f6;
+  font-family: monospace;
+  font-weight: 600;
+  margin-bottom: 3px;
+}
+ 
+.uss2-ticket-subject {
+  font-size: 0.86rem;
+  color: #1a2236;
+  font-weight: 500;
+}
+ 
+.uss2-ticket-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+ 
+.uss2-ticket-status {
+  padding: 3px 9px;
+  border-radius: 10px;
+  font-size: 0.73rem;
+  font-weight: 700;
+}
+ 
+.uss2-open     { background: #fffbeb; color: #d97706; }
+.uss2-resolved { background: #ecfdf5; color: #059669; }
+ 
+.uss2-ticket-date {
+  font-size: 0.74rem;
+  color: #94a3b8;
+}
+ 
+.uss2-empty {
+  padding: 24px 20px;
+  text-align: center;
+  color: #94a3b8;
+  font-size: 0.85rem;
+}
+ 
+/* FAQ */
+.uss2-faq-list {
+  padding: 8px 0;
+}
+ 
+.uss2-faq-item {
+  border-bottom: 1px solid #f1f5f9;
+}
+ 
+.uss2-faq-item:last-child { border-bottom: none; }
+ 
+.uss2-faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 14px 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: #1a2236;
+  transition: background 0.15s;
+  gap: 10px;
+}
+ 
+.uss2-faq-question:hover { background: #f8fafc; }
+.uss2-faq-question svg { flex-shrink: 0; color: #64748b; }
+ 
+.uss2-faq-answer {
+  padding: 0 20px 14px;
+  font-size: 0.83rem;
+  color: #64748b;
+  line-height: 1.55;
+  animation: uss2-open 0.2s ease;
+}
+ 
+@keyframes uss2-open {
+  from { opacity: 0; transform: translateY(-4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+ 
+@media (max-width: 1000px) {
+  .uss2-grid { grid-template-columns: 1fr; }
+  .uss2-contact-banner { flex-direction: column; gap: 16px; }
+  .uss2-contact-divider { width: 100%; height: 1px; margin: 0; }
+}

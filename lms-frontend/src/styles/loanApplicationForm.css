@@ -1,0 +1,79 @@
+.form-body{
+    background: var(--background-color);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-dark);
+    min-height: 100vh;
+}
+
+.loan-application-form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 90px;
+    padding: 20px;
+    border:2px solid var(--primary-dark);
+    border-radius: 20px;
+}
+
+.submit-btn{
+    font-size: 15px;
+}
+
+input[type="text"],input[type="email"], input[type="number"], textarea{
+    background-color: var(--surface-color);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+}
+
+a{
+    margin: 10px;
+    color:var(--primary-color);
+    transition: 30ms;
+}
+
+.input-div{
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+    text-align: left;
+}
+
+.main-container{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding: 20px;
+}
+
+.loan-application-form h1{
+    color: var(--primary-color);
+}
+
+.tenure-range {
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--primary-dark);
+  margin-bottom: 20px;
+}
+
+.slider {
+  -webkit-appearance: none; 
+  width: 80%;
+  height: 4px;
+  background: var(--surface-color);      
+  outline: none;
+}
+
+.loan-application-form button:hover{
+    background-color: var(--primary-color);
+    color: white;
+}

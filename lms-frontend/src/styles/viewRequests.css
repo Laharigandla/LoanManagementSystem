@@ -1,0 +1,342 @@
+.loanov-shell {
+  max-width: 1280px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 20px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 18px 36px rgba(15, 23, 42, 0.08);
+  padding: 10px;
+  width: 100%;
+  min-width: 0;
+}
+
+.loanov-header h1 {
+  margin: 0;
+  font-size: clamp(1.5rem, 2.8vw, 2rem);
+  color: #0f172a;
+}
+
+.loanov-header p {
+  margin: 6px 0 0;
+  color: #64748b;
+}
+
+.loanov-stats {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(150px, 1fr));
+  gap: 10px;
+}
+
+.loanov-stat {
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 12px;
+  background: linear-gradient(145deg, #ffffff, #f8fafc);
+  min-width: 0;
+  overflow: hidden;
+}
+
+.loanov-stat span {
+  color: #64748b;
+  font-size: 12px;
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.loanov-stat strong {
+  margin-top: 4px;
+  color: #0f172a;
+  font-size: 1.05rem;
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.loanov-toolbar {
+  margin-top: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.loanov-search {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: #fff;
+}
+
+.loanov-search input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.loanov-filters {
+  display: flex;
+  gap: 8px;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+  scrollbar-width: none;
+}
+
+.loanov-filters::-webkit-scrollbar {
+  display: none;
+}
+
+.loanov-filters button {
+  border: 1px solid #cbd5e1;
+  background: #fff;
+  border-radius: 999px;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #334155;
+}
+
+.loanov-filters button.active {
+  background: var(--primary-color);
+  border-color: var(--primary-color);
+  color: #fff;
+}
+
+.loanov-state {
+  margin-top: 20px;
+  color: #64748b;
+}
+
+.loanov-error {
+  margin-top: 20px;
+  color: #b91c1c;
+}
+
+.loanov-table-wrap {
+  margin-top: 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  overflow: auto;
+  max-width: 100%;
+}
+
+.loanov-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 980px;
+}
+
+.loanov-table thead th {
+  background: #f8fafc;
+  color: #334155;
+  text-align: left;
+  font-size: 12px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  padding: 12px;
+}
+
+.loanov-table td {
+  border-top: 1px solid #e2e8f0;
+  padding: 12px;
+  font-size: 14px;
+  color: #0f172a;
+}
+
+.loanov-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.mono {
+  font-family: "Consolas", "Courier New", monospace;
+}
+
+.money {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.loanov-badge {
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 700;
+  display: inline-block;
+}
+
+.loanov-badge.active {
+  color: #065f46;
+  background: #d1fae5;
+}
+
+.loanov-badge.sanctioned {
+  color: #1e40af;
+  background: #dbeafe;
+}
+
+.loanov-badge.closed {
+  color: #334155;
+  background: #e2e8f0;
+}
+
+.loanov-cards {
+  display: grid;
+  margin-top: 14px;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  min-width: 0;
+}
+
+.loanov-card {
+  border: 1px solid #dbe7f6;
+  border-radius: 16px;
+  padding: 14px;
+  background: linear-gradient(155deg, #ffffff, #f8fbff);
+  box-shadow: 0 10px 20px rgba(15, 23, 42, 0.06);
+  min-width: 0;
+  overflow: hidden;
+}
+
+.loanov-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.loanov-card-head p {
+  margin: 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.loanov-card-head span {
+  color: #64748b;
+  font-size: 12px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.loanov-card-head .loanov-badge {
+  flex: 0 1 auto;
+  max-width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.loanov-card-amount {
+  margin-top: 10px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: #fff;
+  padding: 10px;
+}
+
+.loanov-card-amount span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.loanov-card-amount strong {
+  display: block;
+  margin-top: 4px;
+  color: #0f172a;
+  font-size: 1rem;
+}
+
+.loanov-card-row {
+  margin-top: 8px;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  font-size: 13px;
+  min-width: 0;
+}
+
+.loanov-card-row span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #64748b;
+  flex: 0 1 45%;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.loanov-card-row strong {
+  flex: 1 1 45%;
+  margin-left: auto;
+  min-width: 0;
+  word-break: break-word;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 1100px) {
+  .loanov-stats {
+    grid-template-columns: repeat(3, minmax(130px, 1fr));
+  }
+}
+
+@media (max-width: 860px) {
+  .loanov-page {
+    padding: 84px 12px 16px;
+  }
+
+  .loanov-shell {
+    border-radius: 14px;
+    padding: 14px;
+  }
+
+  .loanov-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .loanov-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .loanov-filters {
+    overflow-x: auto;
+    padding-bottom: 2px;
+  }
+
+  .loanov-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .loanov-table-wrap {
+    display: none;
+  }
+
+  .loanov-filters button {
+    flex: 0 0 auto;
+  }
+
+  .loanov-badge {
+    white-space: normal;
+    font-size: 11px;
+    padding: 4px 8px;
+  }
+}
+
+@media (max-width: 520px) {
+  .loanov-stats {
+    grid-template-columns: 1fr;
+  }
+}

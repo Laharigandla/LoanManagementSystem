@@ -1,0 +1,403 @@
+/* ===========================
+   LMN – Page Base
+=========================== */
+/* ===========================
+   LMN – Page Base
+=========================== */
+.lmn-page {
+  min-height: 100vh;
+  background: var(--bg-light);
+  background: var(--bg-light);
+}
+ 
+/* ===========================
+   Hero Section
+=========================== */
+.lmn-hero {
+  padding: 150px 16px 36px;
+  background: linear-gradient(
+    140deg,
+    var(--primary-dark),
+    var(--primary-color) 45%,
+    var(--secondary-color)
+  );
+  padding: 150px 16px 36px;
+  background: linear-gradient(
+    140deg,
+    var(--primary-dark),
+    var(--primary-color) 45%,
+    var(--secondary-color)
+  );
+}
+ 
+.lmn-hero-content {
+  width: min(1160px, 100%);
+  margin: 0 auto;
+  color: #f1f5f9;
+  color: #f1f5f9;
+}
+ 
+.lmn-hero-content h1 {
+  margin: 0;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+}
+ 
+.lmn-hero-content p {
+  margin-top: 10px;
+  margin-top: 10px;
+  max-width: 720px;
+  color: rgba(241, 245, 249, 0.92);
+  color: rgba(241, 245, 249, 0.92);
+}
+ 
+/* ===========================
+   Hero Actions
+=========================== */
+.lmn-hero-actions {
+  margin-top: 18px;
+  margin-top: 18px;
+  display: flex;
+  gap: 10px;
+}
+ 
+.lmn-hero-actions button {
+  border: none;
+  border-radius: 999px;
+  background: var(--bg-white);
+  color: var(--text-dark);
+  padding: 10px 18px;
+  background: var(--bg-white);
+  color: var(--text-dark);
+  padding: 10px 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--transition);
+}
+ 
+.lmn-hero-actions button:hover {
+  transform: translateY(-1px);
+}
+ 
+.lmn-hero-actions button.ghost {
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: #f1f5f9;
+  color: #f1f5f9;
+}
+ 
+/* ===========================
+   Section Wrapper
+=========================== */
+.lmn-section {
+  width: min(1160px, 100%);
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+ 
+.lmn-section-header h2 {
+  margin: 0;
+  color: var(--text-dark);
+  color: var(--text-dark);
+  font-size: clamp(1.25rem, 2.3vw, 1.7rem);
+}
+ 
+.lmn-section-header p {
+  margin-top: 8px;
+  color: var(--text-muted);
+  margin-top: 8px;
+  color: var(--text-muted);
+}
+ 
+/* ===========================
+   Carousel
+=========================== */
+.lmn-carousel {
+  margin-top: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+ 
+.lmn-nav {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  border: none;
+  background: var(--primary-color);
+  border-radius: 999px;
+  border: none;
+  background: var(--primary-color);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: var(--transition);
+}
+ 
+.lmn-nav:hover {
+  background: var(--primary-dark);
+}
+ 
+.lmn-stage {
+  position: relative;
+  width: min(880px, 100%);
+  height: 420px;
+  overflow: hidden;
+}
+ 
+/* ===========================
+   Slides
+=========================== */
+.lmn-slide {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: min(450px, calc(100% - 20px));
+  transform: translateX(-50%) scale(0.78);
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.45s ease;
+  border: 1px solid var(--border-color);
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  background: var(--bg-white);
+  background: var(--bg-white);
+  padding: 18px;
+  box-shadow: var(--shadow-md);
+  box-shadow: var(--shadow-md);
+}
+ 
+.lmn-slide.active {
+  opacity: 1;
+  transform: translateX(-50%) scale(1);
+  pointer-events: auto;
+  z-index: 3;
+}
+ 
+.lmn-slide.prev {
+  opacity: 0.45;
+  transform: translateX(-145%) scale(0.87);
+  z-index: 2;
+}
+ 
+.lmn-slide.next {
+  opacity: 0.45;
+  transform: translateX(45%) scale(0.87);
+  z-index: 2;
+}
+ 
+/* ===========================
+   Slide Content
+=========================== */
+.lmn-card-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: rgba(63, 42, 68, 0.12);
+  color: var(--primary-color);
+  background: rgba(63, 42, 68, 0.12);
+  color: var(--primary-color);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+ 
+.lmn-slide h3 {
+  margin-top: 12px;
+  color: var(--text-dark);
+  margin-top: 12px;
+  color: var(--text-dark);
+}
+ 
+.lmn-slide p {
+  margin-top: 8px;
+  color: var(--text-muted);
+  margin-top: 8px;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+ 
+/* ===========================
+   Meta Panel
+=========================== */
+.lmn-meta {
+  margin-top: 12px;
+  border: 1px solid var(--border-color);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: #f8fafc;
+  padding: 10px;
+  display: grid;
+  gap: 8px;
+}
+ 
+.lmn-meta div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+ 
+.lmn-meta span {
+  font-size: 12px;
+  color: var(--text-muted);
+  color: var(--text-muted);
+}
+ 
+.lmn-meta strong {
+  font-size: 13px;
+  color: var(--text-dark);
+  color: var(--text-dark);
+}
+ 
+/* ===========================
+   Slide CTA
+=========================== */
+.lmn-slide button {
+  margin-top: 12px;
+  width: 100%;
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(
+    135deg,
+    var(--primary-color),
+    var(--primary-light)
+  );
+  background: linear-gradient(
+    135deg,
+    var(--primary-color),
+    var(--primary-light)
+  );
+  color: #fff;
+  padding: 10px 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+ 
+/* ===========================
+   Products Grid
+=========================== */
+.lmn-emi-wrap {
+  width: min(1160px, 100%);
+  margin: 0 auto;
+  padding: 0 16px 20px;
+}
+ 
+.lmn-products-grid {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(230px, 1fr));
+  gap: 14px;
+}
+ 
+.lmn-product-card {
+  border: 1px solid var(--border-color);
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  background: linear-gradient(155deg, #ffffff, #faf7f4);
+  background: linear-gradient(155deg, #ffffff, #faf7f4);
+  padding: 16px;
+  box-shadow: var(--shadow-md);
+  transition: var(--transition);
+  box-shadow: var(--shadow-md);
+  transition: var(--transition);
+}
+ 
+.lmn-product-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-color);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--accent-color);
+  box-shadow: var(--shadow-lg);
+}
+ 
+/* ===========================
+   Product Card Content
+=========================== */
+.lmn-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+ 
+.lmn-chip {
+  border-radius: 999px;
+  border: 1px solid rgba(226, 160, 63, 0.35);
+  background: rgba(226, 160, 63, 0.15);
+  color: var(--secondary-color);
+  padding: 4px 10px;
+  border: 1px solid rgba(226, 160, 63, 0.35);
+  background: rgba(226, 160, 63, 0.15);
+  color: var(--secondary-color);
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 700;
+}
+ 
+.lmn-product-card h3 {
+  margin-top: 12px;
+  color: var(--text-dark);
+  margin-top: 12px;
+  color: var(--text-dark);
+  font-size: 1.1rem;
+}
+ 
+.lmn-product-card p {
+  margin-top: 8px;
+  color: var(--text-muted);
+  margin-top: 8px;
+  color: var(--text-muted);
+  line-height: 1.52;
+  min-height: 46px;
+}
+ 
+.lmn-product-card button {
+  margin-top: 12px;
+  width: 100%;
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(
+    135deg,
+    var(--primary-color),
+    var(--secondary-color)
+  );
+  background: linear-gradient(
+    135deg,
+    var(--primary-color),
+    var(--secondary-color)
+  );
+  color: #fff;
+  padding: 10px 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+ 
+/* ===========================
+   Responsive
+=========================== */
+@media (max-width: 900px) {
+  .lmn-carousel {
+    gap: 6px;
+  }
+ 
+  .lmn-stage {
+    height: 450px;
+  }
+ 
+  .lmn-slide.prev,
+  .lmn-slide.next {
+    opacity: 0;
+    pointer-events: none;
+  }
+ 
+  .lmn-hero-actions {
+    flex-wrap: wrap;
+  }
+ 
+  .lmn-products-grid {
+    grid-template-columns: 1fr;
+  }
+}

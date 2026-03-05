@@ -1,0 +1,64 @@
+.adminpg-wrap {
+  margin-top: 10px;
+  border: 1px solid #dbe2ef;
+  border-radius: 12px;
+  background: #fff;
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-width: 0;
+}
+
+.adminpg-summary {
+  margin: 0;
+  color: #475569;
+  font-size: 0.84rem;
+}
+
+.adminpg-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.adminpg-controls label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #334155;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.adminpg-controls select,
+.adminpg-controls button {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #fff;
+  padding: 6px 10px;
+  font: inherit;
+}
+
+.adminpg-controls button {
+  cursor: pointer;
+}
+
+.adminpg-controls button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+@media (max-width: 700px) {
+  .adminpg-wrap {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .adminpg-controls {
+    justify-content: space-between;
+  }
+}

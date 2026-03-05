@@ -1,0 +1,204 @@
+.feature-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4rem;
+  padding: 3rem;
+  background: var(--bg-white, #ffffff);
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.feature-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(26, 86, 219, 0.02) 0%, transparent 50%);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.feature-container:hover::before {
+  opacity: 1;
+}
+
+.feature-container:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 35px rgba(26, 86, 219, 0.15);
+}
+
+.text-container-end {
+  flex: 1;
+  max-width: 600px;
+  position: relative;
+}
+
+.text-container-end h2 {
+  font-family: "Special Gothic Expanded One";
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: 700;
+  color: var(--text-dark, #1f2937);
+  margin-bottom: 1.25rem;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.text-container-end p {
+  font-family: "Google Sans";
+  font-size: clamp(1rem, 1.5vw, 1.125rem);
+  line-height: 1.8;
+  color: var(--text-light, #6b7280);
+  margin: 0;
+}
+
+.feature-container:hover .text-container-end h2 {
+  color: var(--primary-color, #1a56db);
+  transition: color 0.3s ease;
+}
+
+.image-container {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 280px;
+  height: 280px;
+  background: linear-gradient(135deg, #f0f4ff 0%, #e8eef5 100%);
+  border-radius: 20px;
+  padding: 2rem;
+  position: relative;
+  transition: all 0.4s ease;
+}
+
+/* Decorative Circle Background */
+.image-container::before {
+  content: '';
+  position: absolute;
+  width: 120%;
+  height: 120%;
+  background: radial-gradient(circle, rgba(26, 86, 219, 0.1) 0%, transparent 70%);
+  border-radius: 50%;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.feature-container:hover .image-container::before {
+  opacity: 1;
+}
+
+.feature-container:hover .image-container {
+  transform: scale(1.05) rotate(2deg);
+  background: linear-gradient(135deg, #e8f0ff 0%, #dce6f5 100%);
+}
+
+/* Icon Image Styles */
+.icon-class {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.1));
+  transition: all 0.4s ease;
+}
+
+.feature-container:hover .icon-class {
+  filter: drop-shadow(0 8px 20px rgba(26, 86, 219, 0.2));
+  transform: scale(1.05);
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+/* Tablet Devices */
+@media (max-width: 1024px) {
+  .feature-container {
+    gap: 3rem;
+    padding: 2.5rem;
+  }
+
+  .image-container {
+    width: 240px;
+    height: 240px;
+    padding: 1.5rem;
+  }
+}
+
+/* Mobile Devices */
+@media (max-width: 768px) {
+  .feature-container {
+    flex-direction: column;
+    gap: 2.5rem;
+    padding: 2rem;
+    text-align: center;
+  }
+
+  .text-container-start {
+    max-width: 100%;
+  }
+
+  .text-container-start h2 {
+    margin-bottom: 1rem;
+  }
+
+  .image-container {
+    width: 220px;
+    height: 220px;
+  }
+
+  .feature-container:hover {
+    transform: translateY(-5px);
+  }
+}
+
+/* Small Mobile Devices */
+@media (max-width: 480px) {
+  .feature-container {
+    padding: 1.5rem;
+    gap: 2rem;
+  }
+
+  .image-container {
+    width: 180px;
+    height: 180px;
+    padding: 1rem;
+  }
+
+  .text-container-start p br {
+    display: none;
+  }
+}
+
+/* ============================================
+   ACCESSIBILITY
+   ============================================ */
+
+/* Reduced Motion for Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .feature-container,
+  .feature-container::before,
+  .image-container,
+  .icon-class,
+  .text-container-start h2 {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .feature-container:hover {
+    transform: none;
+  }
+
+  .feature-container:hover .image-container {
+    transform: none;
+  }
+
+  .feature-container:hover .icon-class {
+    transform: none;
+  }
+}

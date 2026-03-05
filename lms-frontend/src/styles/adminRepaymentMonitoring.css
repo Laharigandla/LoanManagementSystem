@@ -1,0 +1,600 @@
+/* ===========================
+   Shell / Container
+=========================== */
+.armv2-shell {
+  max-width: 1320px;
+  margin: 0 auto;
+  background: var(--bg-white);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  background: var(--bg-white);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  padding: 10px;
+  box-shadow: var(--shadow-lg);
+  box-shadow: var(--shadow-lg);
+}
+ 
+/* ===========================
+   Header
+=========================== */
+.armv2-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  gap: 12px;
+}
+ 
+.armv2-header h1 {
+  margin: 0;
+  color: var(--text-dark);
+  color: var(--text-dark);
+  font-size: clamp(1.45rem, 2.5vw, 2rem);
+}
+ 
+.armv2-header p {
+  margin: 8px 0 0;
+  color: var(--text-muted);
+  color: var(--text-muted);
+}
+ 
+.armv2-header button {
+  border: none;
+  border-radius: 10px;
+  background: var(--primary-color);
+  background: var(--primary-color);
+  color: #fff;
+  padding: 10px 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--transition);
+}
+ 
+.armv2-header button:hover {
+  background: var(--primary-dark);
+}
+ 
+/* ===========================
+   KPI Cards
+=========================== */
+.armv2-kpis {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(150px, 1fr));
+  gap: 12px;
+  gap: 12px;
+}
+ 
+.armv2-kpi {
+  border: 1px solid var(--border-color);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  padding: 14px;
+  background: linear-gradient(145deg, #ffffff, #f8fafc);
+  box-shadow: var(--shadow-sm);
+  padding: 14px;
+  background: linear-gradient(145deg, #ffffff, #f8fafc);
+  box-shadow: var(--shadow-sm);
+}
+ 
+.armv2-kpi span {
+  font-size: 12px;
+  color: var(--text-muted);
+  color: var(--text-muted);
+}
+ 
+.armv2-kpi strong {
+  display: block;
+  margin-top: 6px;
+  font-size: 1.1rem;
+  color: var(--text-dark);
+  margin-top: 6px;
+  font-size: 1.1rem;
+  color: var(--text-dark);
+}
+ 
+/* ===========================
+   Toolbar
+=========================== */
+.armv2-toolbar {
+  margin-top: 16px;
+  display: flex;
+  gap: 10px;
+}
+ 
+.armv2-toolbar input {
+  flex: 1;
+  border: 1px solid var(--border-color);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+  font-size: 14px;
+}
+ 
+.armv2-toolbar button {
+  border: none;
+  border-radius: 10px;
+  background: var(--secondary-color);
+  background: var(--secondary-color);
+  color: #fff;
+  padding: 10px 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--transition);
+}
+ 
+.armv2-toolbar button:hover {
+  filter: brightness(1.05);
+}
+ 
+/* ===========================
+   Tabs
+=========================== */
+.armv2-tabs {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+}
+ 
+.armv2-tabs button {
+  border: 1px solid var(--border-color);
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  background: var(--bg-white);
+  color: var(--text-light);
+  background: var(--bg-white);
+  color: var(--text-light);
+  font-weight: 700;
+  padding: 8px 14px;
+  padding: 8px 14px;
+  cursor: pointer;
+  transition: var(--transition);
+  transition: var(--transition);
+}
+ 
+.armv2-tabs button.active {
+  background: var(--primary-color);
+  border-color: var(--primary-color);
+  background: var(--primary-color);
+  border-color: var(--primary-color);
+  color: #fff;
+}
+ 
+/* ===========================
+   Banners
+=========================== */
+.armv2-banner {
+  margin-top: 12px;
+  font-size: 14px;
+  color: var(--text-muted);
+  font-size: 14px;
+  color: var(--text-muted);
+}
+ 
+.armv2-banner.success {
+  color: #166534;
+}
+ 
+.armv2-banner.error {
+  color: #991b1b;
+  color: #991b1b;
+}
+ 
+/* ===========================
+   Table
+=========================== */
+.armv2-table-wrap {
+  margin-top: 14px;
+  border: 1px solid var(--border-color);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--bg-white);
+  background: var(--bg-white);
+}
+ 
+.armv2-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+ 
+.armv2-table th,
+.armv2-table td {
+  padding: 12px;
+  font-size: 14px;
+  font-size: 14px;
+  text-align: left;
+  color: var(--text-dark);
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-dark);
+  border-bottom: 1px solid var(--border-color);
+}
+ 
+.armv2-table thead th {
+  background: #f8fafc;
+  background: #f8fafc;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: var(--text-light);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: var(--text-light);
+}
+ 
+.mono {
+  font-family: "Consolas", "Courier New", monospace;
+}
+ 
+/* ===========================
+   Status Pills
+=========================== */
+.armv2-status {
+  display: inline-flex;
+  padding: 5px 12px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  max-width: 100%;
+  white-space: nowrap;
+  line-height: 1.25;
+  text-align: center;
+}
+ 
+.armv2-status.active {
+  background: #dcfce7;
+  color: #065f46;
+}
+ 
+.armv2-status.failed {
+  background: #fee2e2;
+  color: #991b1b;
+}
+ 
+.armv2-status.success {
+  background: #dbeafe;
+  color: #1e3a8a;
+}
+ 
+.armv2-status.retry_pending {
+  background: #ffedd5;
+  color: #9a3412;
+}
+ 
+.armv2-status.reversed {
+  background: #e5e7eb;
+  color: #374151;
+}
+ 
+/* ===========================
+   Row Actions
+=========================== */
+.armv2-actions {
+  display: flex;
+  gap: 8px;
+}
+ 
+.armv2-action {
+  border: none;
+  border-radius: 8px;
+  background: var(--primary-light);
+  background: var(--primary-light);
+  color: #fff;
+  padding: 8px 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--transition);
+}
+ 
+.armv2-action:hover {
+  filter: brightness(1.05);
+}
+ 
+.armv2-action.danger {
+  background: #dc2626;
+}
+ 
+.armv2-action:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+ 
+/* ===========================
+   Modal
+=========================== */
+.armv2-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(30, 27, 27, 0.55);
+  background: rgba(30, 27, 27, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 200;
+}
+ 
+.armv2-modal {
+  width: min(460px, 100%);
+  background: var(--bg-white);
+  background: var(--bg-white);
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: var(--shadow-xl);
+  box-shadow: var(--shadow-xl);
+}
+ 
+.armv2-modal h2 {
+  margin: 0;
+  color: var(--text-dark);
+  color: var(--text-dark);
+}
+ 
+.armv2-modal p {
+  margin: 6px 0 0;
+  color: var(--text-muted);
+  color: var(--text-muted);
+}
+ 
+.armv2-modal label {
+  margin-top: 12px;
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--text-light);
+  color: var(--text-light);
+}
+ 
+.armv2-modal input,
+.armv2-modal textarea {
+  border: 1px solid var(--border-color);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 10px;
+  font: inherit;
+}
+ 
+.armv2-modal-actions {
+  margin-top: 14px;
+  margin-top: 14px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+ 
+.armv2-modal-actions button {
+  border: 1px solid var(--border-color);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background: var(--bg-white);
+  padding: 8px 14px;
+  background: var(--bg-white);
+  padding: 8px 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+ 
+.armv2-modal-actions .confirm {
+  background: var(--primary-color);
+  background: var(--primary-color);
+  border: none;
+  color: #fff;
+}
+ 
+.armv2-modal-actions .danger {
+  background: #dc2626;
+  border: none;
+  border: none;
+  color: #fff;
+}
+ 
+/* ===========================
+   Responsive
+=========================== */
+@media (max-width: 980px) {
+  .armv2-page {
+    padding: 84px 12px 16px;
+  }
+ 
+  .armv2-shell {
+    padding: 14px;
+    padding: 14px;
+    border-radius: 14px;
+  }
+ 
+  .armv2-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+ 
+  .armv2-kpis {
+    grid-template-columns: repeat(2, minmax(120px, 1fr));
+  }
+ 
+  .armv2-toolbar {
+    flex-direction: column;
+  }
+ 
+  .armv2-tabs {
+    overflow-x: auto;
+    padding-bottom: 4px;
+    padding-bottom: 4px;
+  }
+ 
+  .armv2-table-wrap {
+    overflow-x: auto;
+  }
+ 
+  .armv2-table {
+    min-width: 780px;
+  }
+}
+
+/* ===========================
+   Modal Refresh
+=========================== */
+.armv2-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 220;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(15, 23, 42, 0.58);
+  backdrop-filter: blur(3px);
+}
+
+.armv2-modal {
+  width: min(560px, 100%);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  background: linear-gradient(165deg, #ffffff 0%, #f8fbff 100%);
+  box-shadow: 0 28px 56px rgba(15, 23, 42, 0.3);
+  padding: 18px;
+  animation: armv2ModalIn 0.2s ease-out;
+}
+
+@keyframes armv2ModalIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.armv2-modal h2 {
+  margin: 0;
+  font-size: 1.15rem;
+  color: var(--text-dark);
+}
+
+.armv2-modal p {
+  margin: 8px 0 0;
+  color: var(--text-light);
+  line-height: 1.45;
+}
+
+.armv2-modal label {
+  margin-top: 12px;
+  display: grid;
+  gap: 6px;
+  font-size: 0.9rem;
+  color: var(--text-dark);
+  font-weight: 600;
+}
+
+.armv2-modal input,
+.armv2-modal textarea {
+  width: 100%;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 10px 12px;
+  font: inherit;
+  background: #fff;
+}
+
+.armv2-modal input:focus,
+.armv2-modal textarea:focus {
+  outline: none;
+  border-color: #0ea5e9;
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.17);
+}
+
+.armv2-modal textarea {
+  resize: vertical;
+  min-height: 108px;
+}
+
+.armv2-modal-actions {
+  margin-top: 14px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.armv2-modal-actions button {
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--text-dark);
+  padding: 9px 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.armv2-modal-actions .confirm {
+  border: none;
+  background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%);
+  color: #fff;
+}
+
+.armv2-modal-actions .danger {
+  border: none;
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+  color: #fff;
+}
+
+.armv2-modal-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 640px) {
+  .armv2-modal-backdrop {
+    padding: 12px;
+  }
+
+  .armv2-modal {
+    width: 100%;
+    border-radius: 14px;
+    padding: 14px;
+  }
+
+  .armv2-modal h2 {
+    font-size: 1.03rem;
+  }
+
+  .armv2-modal p {
+    font-size: 0.86rem;
+  }
+
+  .armv2-modal-actions {
+    flex-direction: column-reverse;
+  }
+
+  .armv2-modal-actions button {
+    width: 100%;
+  }
+}
+
+/* Layout containment overrides */
+.armv2-shell {
+  width: 100%;
+  min-width: 0;
+}
+
+.armv2-kpis {
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+
+.armv2-table-wrap {
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+.armv2-table {
+  min-width: 780px;
+}
+
+.armv2-actions {
+  flex-wrap: wrap;
+}

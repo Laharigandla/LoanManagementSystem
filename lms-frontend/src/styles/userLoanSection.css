@@ -1,0 +1,1108 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
+ 
+.uls-root {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  font-family: "Manrope", "Segoe UI", sans-serif;
+}
+ 
+.uls-stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(120px, 1fr));
+  gap: 10px;
+}
+ 
+.uls-stat {
+  border: 1px solid #dbe4ef;
+  border-radius: 12px;
+  background: #fff;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+ 
+.uls-stat span {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+ 
+.uls-stat p {
+  margin: 2px 0 0;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+}
+ 
+.uls-stat.blue svg { color: #0ea5e9; }
+.uls-stat.green svg { color: #10b981; }
+.uls-stat.yellow svg { color: #f59e0b; }
+.uls-stat.red svg { color: #ef4444; }
+ 
+.uls-section {
+  border: 1px solid #dbe4ef;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 12px 22px rgba(15, 23, 42, 0.05);
+  overflow: hidden;
+}
+ 
+.uls-section-title {
+  padding: 12px;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #0f172a;
+  font-size: 13px;
+  font-weight: 800;
+}
+ 
+.uls-apply-btn {
+  margin-left: auto;
+  border: none;
+  border-radius: 8px;
+  background: var(--primary-color);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+ 
+.uls-apply-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+ 
+.uls-active-loan-card {
+  padding: 12px;
+  border-bottom: 1px solid #eef2f7;
+}
+ 
+.uls-active-loan-card:last-child {
+  border-bottom: none;
+}
+ 
+.uls-active-loan-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+ 
+.uls-active-loan-title {
+  flex: 1;
+}
+ 
+.uls-loan-name {
+  margin: 0 0 4px;
+  color: #0f172a;
+  font-size: 14px;
+  font-weight: 800;
+}
+ 
+.uls-active-loan-amount {
+  text-align: right;
+}
+ 
+.uls-amount-label {
+  margin: 0;
+  font-size: 11px;
+  color: #64748b;
+}
+ 
+.uls-amount-value {
+  margin: 3px 0 0;
+  color: #0f172a;
+  font-size: 14px;
+  font-weight: 800;
+}
+ 
+.uls-view-detail-btn {
+  border: none;
+  border-radius: 8px;
+  background: #e0f2fe;
+  color: #0369a1;
+  padding: 8px 10px;
+  font-size: 12px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+ 
+.uls-status-badge {
+  border-radius: 999px;
+  padding: 5px 10px;
+  font-size: 11px;
+  font-weight: 700;
+}
+ 
+.uls-badge-green { background: #dcfce7; color: #166534; }
+.uls-badge-yellow { background: #fef3c7; color: #92400e; }
+.uls-badge-red { background: #fee2e2; color: #991b1b; }
+.uls-badge-blue { background: #dbeafe; color: #1e3a8a; }
+.uls-badge-grey { background: #e2e8f0; color: #334155; }
+ 
+.uls-emi-card {
+  margin-top: 10px;
+  border: 1px solid #dbe4ef;
+  border-radius: 12px;
+  background: linear-gradient(140deg, #ffffff, #f8fafc);
+  padding: 12px;
+}
+ 
+.uls-emi-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+ 
+.uls-emi-label {
+  margin: 0;
+  color: #64748b;
+  font-size: 11px;
+}
+ 
+.uls-emi-amount {
+  margin: 4px 0 0;
+  color: #0f172a;
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+ 
+.uls-emi-meta {
+  display: grid;
+  gap: 5px;
+}
+ 
+.uls-emi-rate,
+.uls-emi-due {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #0369a1;
+  font-size: 11px;
+  font-weight: 700;
+}
+ 
+.uls-emi-due { color: #92400e; }
+ 
+.uls-emi-progress-section {
+  margin-top: 10px;
+}
+ 
+.uls-emi-progress-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: #64748b;
+  font-weight: 700;
+}
+ 
+.uls-emi-progress-track {
+  margin-top: 6px;
+  height: 8px;
+  border-radius: 999px;
+  background: #e2e8f0;
+  overflow: hidden;
+}
+ 
+.uls-emi-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #0ea5e9, #0f766e);
+}
+ 
+.uls-see-all-emi {
+  width: 100%;
+  margin-top: 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #fff;
+  color: #334155;
+  padding: 8px 10px;
+  font-size: 12px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.uls-foreclosure-box {
+  margin-top: 10px;
+  border: 1px solid #fde68a;
+  border-radius: 10px;
+  background: #fffbeb;
+  padding: 10px;
+  display: grid;
+  gap: 8px;
+}
+
+.uls-foreclosure-note {
+  margin: 0;
+  color: #92400e;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.uls-foreclosure-btn {
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  background: #b45309;
+  color: #fff;
+  padding: 9px 10px;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.uls-foreclosure-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.uls-foreclosure-modal {
+  width: min(560px, 100%);
+}
+
+.uls-foreclosure-summary {
+  border: 1px solid #fde68a;
+  border-radius: 12px;
+  background: #fffbeb;
+  padding: 12px;
+}
+
+.uls-foreclosure-title {
+  margin: 0;
+  color: #78350f;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.uls-foreclosure-amount {
+  margin: 6px 0 0;
+  color: #92400e;
+  font-size: 1.55rem;
+  font-weight: 800;
+}
+
+.uls-foreclosure-copy {
+  margin: 8px 0 0;
+  color: #92400e;
+  font-size: 12px;
+  line-height: 1.45;
+}
+ 
+.uls-emi-table-wrap {
+  margin-top: 8px;
+  border: 1px solid #dbe4ef;
+  border-radius: 10px;
+  overflow: hidden;
+}
+ 
+.uls-emi-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+ 
+.uls-emi-table th,
+.uls-emi-table td {
+  border-bottom: 1px solid #eef2f7;
+  padding: 9px;
+  text-align: left;
+  font-size: 12px;
+}
+ 
+.uls-emi-table thead th {
+  background: #f8fafc;
+  color: #334155;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+ 
+.uls-emi-loading {
+  color: #64748b;
+  font-size: 12px;
+}
+ 
+.uls-filter-row {
+  padding: 10px 12px;
+  border-bottom: 1px solid #eef2f7;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+ 
+.uls-filter-btn {
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  background: #fff;
+  color: #334155;
+  padding: 7px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+ 
+.uls-filter-active {
+  background: var(--primary-color);
+  color: #fff;
+  border-color: var(--primary-color);
+}
+ 
+.uls-app-list {
+  display: grid;
+}
+ 
+.uls-app-card {
+  padding: 12px;
+  border-bottom: 1px solid #eef2f7;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+ 
+.uls-app-card:last-child {
+  border-bottom: none;
+}
+ 
+.uls-app-left {
+  min-width: 170px;
+}
+ 
+.uls-app-purpose {
+  margin: 0;
+  color: #0f172a;
+  font-size: 13px;
+  font-weight: 800;
+}
+ 
+.uls-app-id {
+  margin: 3px 0 0;
+  color: #64748b;
+  font-size: 11px;
+  font-family: "Consolas", "Courier New", monospace;
+}
+ 
+.uls-app-center {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+ 
+.uls-app-detail {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #64748b;
+  font-size: 12px;
+}
+ 
+.uls-empty {
+  padding: 28px 12px;
+  display: grid;
+  place-items: center;
+  gap: 8px;
+  color: #64748b;
+}
+ 
+.uls-empty p {
+  margin: 0;
+  font-weight: 700;
+}
+ 
+.uls-empty button {
+  border: none;
+  border-radius: 8px;
+  background: var(--primary-color);
+  color: #fff;
+  padding: 9px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+ 
+.uls-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.55);
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+ 
+.uls-modal {
+  width: min(560px, 100%);
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 26px 48px rgba(15, 23, 42, 0.25);
+  overflow: hidden;
+}
+ 
+.uls-payment-modal {
+  width: min(620px, 100%);
+}
+ 
+.uls-modal-header {
+  padding: 12px;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+ 
+.uls-modal-header h3 {
+  margin: 0;
+}
+ 
+.uls-modal-id {
+  margin: 3px 0 0;
+  color: #64748b;
+  font-size: 12px;
+}
+ 
+.uls-modal-close {
+  margin-left: auto;
+  border: none;
+  border-radius: 8px;
+  background: #e2e8f0;
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+}
+ 
+.uls-modal-tabs {
+  display: flex;
+  border-bottom: 1px solid #e2e8f0;
+}
+ 
+.uls-modal-tab {
+  border: none;
+  background: #fff;
+  padding: 10px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #64748b;
+  cursor: pointer;
+}
+ 
+.uls-modal-tab.active {
+  color: #0f766e;
+  box-shadow: inset 0 -2px 0 #0f766e;
+}
+ 
+.uls-modal-body {
+  padding: 12px;
+  max-height: 420px;
+  overflow-y: auto;
+}
+ 
+.uls-modal-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(120px, 1fr));
+  gap: 10px;
+}
+ 
+.uls-modal-item {
+  border: 1px solid #dbe4ef;
+  border-radius: 10px;
+  background: #f8fafc;
+  padding: 10px;
+}
+ 
+.uls-modal-label {
+  margin: 0;
+  font-size: 11px;
+  color: #64748b;
+}
+ 
+.uls-modal-value {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: #0f172a;
+  font-weight: 700;
+}
+ 
+.uls-disbursement-card {
+  margin-top: 10px;
+  border: 1px solid #dbe4ef;
+  border-radius: 12px;
+  background: #f8fafc;
+  padding: 12px;
+}
+ 
+.uls-disbursement-card.loading {
+  display: grid;
+  place-items: center;
+  gap: 8px;
+}
+ 
+.uls-disbursement-loader {
+  width: 28px;
+  height: 28px;
+  border: 3px solid #cbd5e1;
+  border-top-color: #0ea5e9;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+ 
+@keyframes spin { to { transform: rotate(360deg); } }
+ 
+.uls-disbursement-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+ 
+.uls-disbursement-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+ 
+.uls-disbursement-title h4 {
+  margin: 0;
+  font-size: 14px;
+}
+ 
+.uls-disbursement-status {
+  border-radius: 8px;
+  padding: 6px 9px;
+  font-size: 12px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+ 
+.uls-disbursement-content {
+  margin-top: 8px;
+  display: grid;
+  gap: 7px;
+}
+ 
+.uls-disbursement-row {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #fff;
+  padding: 8px 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: center;
+}
+ 
+.uls-disbursement-label {
+  color: #64748b;
+  font-size: 12px;
+}
+ 
+.uls-disbursement-value {
+  color: #0f172a;
+  font-size: 12px;
+  font-weight: 700;
+}
+ 
+.uls-disbursement-value.highlight {
+  color: #0369a1;
+  font-size: 14px;
+}
+ 
+.uls-disbursement-value.mono {
+  font-family: "Consolas", "Courier New", monospace;
+}
+ 
+.uls-disbursement-alert {
+  border-radius: 8px;
+  border: 1px solid #fca5a5;
+  background: #fef2f2;
+  color: #991b1b;
+  padding: 8px;
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 700;
+}
+ 
+.uls-disbursement-view-btn {
+  margin-top: 9px;
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  background: #0369a1;
+  color: #fff;
+  padding: 9px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+ 
+.uls-payment-form {
+  display: grid;
+  gap: 12px;
+}
+ 
+.uls-payment-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(140px, 1fr));
+  gap: 10px;
+}
+ 
+.uls-payment-grid label {
+  display: grid;
+  gap: 6px;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 700;
+}
+ 
+.uls-payment-grid label.full {
+  grid-column: 1 / -1;
+}
+ 
+.uls-payment-grid input,
+.uls-payment-grid select {
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font: inherit;
+}
+ 
+.uls-payment-grid input:focus,
+.uls-payment-grid select:focus {
+  outline: none;
+  border-color: #0ea5e9;
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.14);
+}
+
+.uls-payment-inline-label {
+  margin: 0 0 8px;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.uls-stripe-card-wrap {
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  background: #fff;
+  padding: 10px;
+}
+
+.uls-stripe-card-host {
+  border: 1px solid #dbe4ef;
+  border-radius: 8px;
+  padding: 10px 12px;
+  min-height: 42px;
+}
+ 
+.uls-payment-state {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+ 
+.uls-payment-state.info {
+  color: #0369a1;
+}
+ 
+.uls-payment-state.success {
+  color: #166534;
+}
+ 
+.uls-payment-state.error {
+  color: #b91c1c;
+}
+ 
+.uls-payment-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+ 
+.uls-payment-actions button {
+  border: none;
+  border-radius: 8px;
+  padding: 9px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+ 
+.uls-payment-actions button.secondary {
+  background: #e2e8f0;
+  color: #334155;
+}
+ 
+.uls-payment-actions button:not(.secondary) {
+  background: #0f766e;
+  color: #fff;
+}
+ 
+.uls-payment-actions button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+ 
+@media (max-width: 980px) {
+  .uls-stats-row {
+    grid-template-columns: repeat(2, minmax(120px, 1fr));
+  }
+ 
+  .uls-app-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+ 
+  .uls-app-center {
+    width: 100%;
+  }
+ 
+  .uls-modal-grid {
+    grid-template-columns: 1fr;
+  }
+ 
+  .uls-payment-grid {
+    grid-template-columns: 1fr;
+  }
+}
+ 
+/* V3 UI Refresh */
+.uls-root {
+  gap: 18px;
+}
+ 
+.uls-stats-row {
+  gap: 14px;
+}
+ 
+.uls-stat {
+  border: 1px solid #d8e3f2;
+  border-radius: 16px;
+  background: linear-gradient(155deg, #ffffff, #f7fbff);
+  padding: 14px;
+  align-items: flex-start;
+  box-shadow: 0 10px 20px rgba(15, 23, 42, 0.05);
+}
+ 
+.uls-stat-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: rgba(15, 118, 110, 0.09);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+ 
+.uls-stat span {
+  font-size: 1.4rem;
+}
+ 
+.uls-section {
+  border-radius: 18px;
+  box-shadow: 0 18px 34px rgba(15, 23, 42, 0.08);
+}
+ 
+.uls-section-title {
+  padding: 14px 16px;
+  font-size: 14px;
+}
+ 
+.uls-active-loan-card {
+  padding: 16px;
+}
+ 
+.uls-active-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  padding: 12px;
+}
+ 
+.uls-loan-name {
+  font-size: 15px;
+}
+ 
+.uls-loan-subtitle {
+  margin: 0 0 8px;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+}
+ 
+.uls-loan-meta-grid {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(130px, 1fr));
+  gap: 10px;
+}
+ 
+.uls-loan-meta-grid > div {
+  border: 1px solid #dbe7f6;
+  border-radius: 11px;
+  background: #f8fbff;
+  padding: 10px;
+}
+ 
+.uls-loan-meta-grid span {
+  display: block;
+  color: #64748b;
+  font-size: 11px;
+  margin-bottom: 4px;
+}
+ 
+.uls-loan-meta-grid strong {
+  color: #0f172a;
+  font-size: 13px;
+}
+ 
+.uls-loan-flow {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(280px, 1fr));
+  gap: 12px;
+}
+ 
+.uls-loan-panel {
+  min-width: 0;
+}
+ 
+.uls-loan-flow .uls-disbursement-card,
+.uls-loan-flow .uls-emi-card {
+  margin-top: 0;
+  height: 100%;
+}
+ 
+.uls-app-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(260px, 1fr));
+  gap: 12px;
+  padding: 12px;
+}
+ 
+.uls-app-card {
+  border: 1px solid #dbe7f6;
+  border-radius: 14px;
+  background: linear-gradient(155deg, #ffffff, #f8fbff);
+  padding: 14px;
+  display: block;
+}
+ 
+.uls-app-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+ 
+.uls-app-grid {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(120px, 1fr));
+  gap: 8px;
+}
+ 
+.uls-app-detail {
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: #fff;
+  padding: 8px;
+  font-size: 12px;
+}
+ 
+@media (max-width: 1024px) {
+  .uls-loan-meta-grid {
+    grid-template-columns: repeat(2, minmax(130px, 1fr));
+  }
+ 
+  .uls-app-list {
+    grid-template-columns: 1fr;
+  }
+ 
+  .uls-loan-flow {
+    grid-template-columns: 1fr;
+  }
+}
+ 
+@media (max-width: 720px) {
+  .uls-stats-row {
+    grid-template-columns: repeat(2, minmax(130px, 1fr));
+  }
+ 
+  .uls-active-loan-header {
+    flex-wrap: wrap;
+  }
+ 
+  .uls-active-loan-amount {
+    text-align: left;
+  }
+ 
+  .uls-loan-meta-grid,
+  .uls-app-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .uls-foreclosure-box {
+    padding: 9px;
+  }
+
+  .uls-foreclosure-note {
+    font-size: 11px;
+  }
+
+  .uls-foreclosure-btn {
+    font-size: 11px;
+    padding: 8px 9px;
+  }
+
+  .uls-foreclosure-amount {
+    font-size: 1.3rem;
+  }
+
+  .uls-foreclosure-copy,
+  .uls-foreclosure-title {
+    font-size: 11px;
+  }
+}
+
+/* Modal Refresh */
+.uls-modal-overlay {
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(3px);
+  padding: 18px;
+  z-index: 240;
+}
+
+.uls-modal {
+  width: min(680px, 100%);
+  border-radius: 18px;
+  border: 1px solid #d9e4f3;
+  background: linear-gradient(165deg, #ffffff 0%, #f8fbff 100%);
+  box-shadow: 0 30px 58px rgba(15, 23, 42, 0.28);
+  animation: ulsModalIn 0.2s ease-out;
+}
+
+@keyframes ulsModalIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.uls-payment-modal {
+  width: min(720px, 100%);
+}
+
+.uls-modal-header {
+  padding: 14px 16px;
+  background: linear-gradient(135deg, #f8fbff 0%, #eef6ff 100%);
+  border-bottom: 1px solid #dbe7f6;
+}
+
+.uls-modal-header h3 {
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.uls-modal-close {
+  width: 30px;
+  height: 30px;
+  border-radius: 10px;
+  background: #e2e8f0;
+  color: #0f172a;
+  font-weight: 700;
+}
+
+.uls-modal-close:hover {
+  background: #cfd9e8;
+}
+
+.uls-modal-tabs {
+  background: #f8fafc;
+}
+
+.uls-modal-tab {
+  font-size: 0.81rem;
+  font-weight: 800;
+}
+
+.uls-modal-body {
+  padding: 14px 16px;
+  max-height: min(72vh, 620px);
+}
+
+.uls-modal-grid {
+  gap: 12px;
+}
+
+.uls-modal-item {
+  border: 1px solid #dbe7f6;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.uls-modal-label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.uls-modal-value {
+  font-size: 0.83rem;
+}
+
+@media (max-width: 760px) {
+  .uls-modal-overlay {
+    padding: 10px;
+  }
+
+  .uls-modal,
+  .uls-payment-modal {
+    width: 100%;
+    border-radius: 14px;
+  }
+
+  .uls-modal-header {
+    padding: 12px;
+  }
+
+  .uls-modal-body {
+    padding: 12px;
+    max-height: 74vh;
+  }
+
+  .uls-modal-tabs {
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .uls-modal-tab {
+    flex: 0 0 auto;
+  }
+}
